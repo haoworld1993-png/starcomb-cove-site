@@ -8,7 +8,7 @@
 :root{--bg:#fbf7ef;--card:#fff;--ink:#3a3226;--muted:#6f6455;--line:#e6dccb;--accent:#8a6a3b}
 @media (prefers-color-scheme:dark){:root{--bg:#1d1a16;--card:#27231d;--ink:#efe7d8;--muted:#b9ad99;--line:#3a342b;--accent:#d9b877}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC","Noto Sans JP","Noto Sans KR","PingFang TC","Microsoft JhengHei",sans-serif}
 main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
 h1{font-size:26px;margin:0 0 4px}
 h2{font-size:21px;margin:40px 0 12px}
@@ -18,29 +18,30 @@ p{margin:0 0 10px}
 section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0}
 section p,li{color:var(--muted)}
 a{color:var(--accent)}
-nav{margin:0 0 24px;font-size:14px}
+nav{margin:0 0 8px;font-size:14px}
 nav a{margin-right:16px}
+nav.langs{margin:0 0 24px}
 ol,ul{margin:0 0 10px;padding-left:22px}
 </style>
 </head>
 <body>
 <main>
-<nav><a href="index.html">拾星灣</a><a href="privacy.html">隱私權政策與使用條款</a><a href="delete-account.html">刪除帳號與資料</a></nav>
+<nav><a href="index.html">拾星灣</a><a href="privacy.html">隱私權政策</a><a href="terms.html">使用條款</a><a href="delete-account.html">刪除帳號與資料</a></nav>
+<nav class="langs"><a href="delete-account.html" aria-current="page">繁體中文</a><a href="delete-account-zh-hans.html">简体中文</a><a href="delete-account-en.html">English</a><a href="delete-account-ja.html">日本語</a><a href="delete-account-ko.html">한국어</a></nav>
 <h1>拾星灣 刪除帳號與資料</h1>
-<p class="small">Starcomb Cove｜Delete your account and data</p>
+<p class="small">Starcomb Cove｜版本與生效日 2026-12-06｜開發與營運：Haoworld（台灣）</p>
 <section><h3>在 App 裡刪除</h3>
 <ol><li>打開拾星灣，進「設定」。</li><li>拉到最下面，按「刪除所有資料」。</li><li>再按一次確認。</li></ol>
-<p>按下去之後馬上刪除，無法復原。沒有登入的訪客帳號也是一樣的做法。</p></section>
+<p>按下去之後就會刪除，無法復原。沒有登入的訪客帳號也是一樣的做法。</p></section>
 <section><h3>不開 App 申請刪除</h3>
-<p>App 已經移除、或打不開的時候，請用你登入拾星灣的那個 Google 或 Apple 帳號的信箱，寫信到 <a href="mailto:haoworld1993@gmail.com">haoworld1993@gmail.com</a>，主旨寫「刪除拾星灣帳號」。我們確認是你本人之後，會在 30 天內刪除，並回信告訴你。</p>
-<p>訪客帳號沒有信箱可以對應，只能在 App 裡刪除。</p></section>
+<p>App 已經移除、或打不開的時候，請寫信到 <a href="mailto:haoworld1993@gmail.com">haoworld1993@gmail.com</a>，主旨寫「刪除拾星灣帳號」，並用你登入拾星灣的那個 Google 或 Apple 帳號的信箱寄出，或在信裡附上 App「設定」裡顯示過的帳號代碼。我們確認是你本人之後，會在 10 天內刪除，並回信告訴你。</p>
+<p>訪客帳號沒有信箱可以對應，請在 App 裡刪除，或來信附上帳號代碼。App 已經移除、也沒有記下代碼的訪客帳號，伺服器會在它連續 12 個月沒有使用之後自動刪除。</p>
+<p>只想刪 AI 功能的資料、保留帳號：登入之後，在 App 的「週報、月報」按「刪除對話、筆記和回顧」。</p></section>
 <section><h3>會刪除哪些資料</h3>
-<ul><li>你的帳號，以及登入服務提供的電子郵件、名稱和大頭貼網址。</li><li>你的小屋：暱稱、人物的造型、房間的擺設、收藏和拾星的紀錄。</li><li>好友名單、封鎖名單、來訪紀錄，以及你在交換廣場的刊登。</li><li>塔羅問答和聊聊的對話、AI 整理的筆記和回顧、信箱裡的信。</li><li>手機上的出生資料和設定（在 App 裡刪除時）。</li></ul></section>
+<ul><li>你的帳號，以及登入服務提供的電子郵件、名稱和大頭貼網址。</li><li>你的小屋：暱稱、人物的造型、房間的擺設、收藏和拾星的紀錄。</li><li>好友名單、封鎖名單、來訪紀錄，以及你在交換廣場的刊登。</li><li>塔羅問答和聊聊的對話、AI 整理的筆記和回顧、信箱裡的信、你同意和撤回 AI 同意書的紀錄、你回報過的 AI 內容、每天使用次數的紀錄。</li><li>手機上的出生資料和設定（在 App 裡刪除時）。</li></ul></section>
 <section><h3>不會馬上消失的資料</h3>
-<ul><li>你送給別人的禮物和已經換好的交換：東西留在對方的收藏裡，紀錄上不再對應到你的帳號。</li><li>你檢舉過別人的紀錄：留著用來處理不當的暱稱，紀錄上不再對應到你的帳號。</li><li>Anthropic 那邊保留的 AI 功能內容：最多 30 天後由對方刪除（被判定違反其使用政策的最多 2 年）。</li><li>訂閱：刪除帳號不會自動取消訂閱，請先到 App Store 或 Google Play 的訂閱設定取消。</li></ul></section>
-<section><h3>English</h3>
-<p>In the app: Settings → scroll to the bottom → “刪除所有資料” (Delete all data) → confirm. Your account and all data stored on our servers are deleted immediately.</p>
-<p>Without the app: email <a href="mailto:haoworld1993@gmail.com">haoworld1993@gmail.com</a> from the address of the Google or Apple account you signed in with, subject “Delete Starcomb Cove account”. We delete the account and its data within 30 days. Deleting your account does not cancel a subscription; cancel it in App Store or Google Play first.</p></section>
+<ul><li>你送給別人的禮物和已經換好的交換：東西留在對方的收藏裡，紀錄上不再對應到你的帳號。</li><li>你檢舉過別人的紀錄：留著用來處理不當的暱稱，紀錄上不再對應到你的帳號。</li><li>Anthropic 那邊保留的 AI 功能內容：30 天內由對方刪除；被它的安全系統判定違反使用政策的內容最多保留 2 年，判定的分數最多保留 7 年。</li><li>RevenueCat 保存的匿名購買紀錄和 Google 廣告那邊的資料：不在我們的伺服器上，刪除帳號不會動到。</li><li>訂閱：刪除帳號不會自動取消訂閱，請先到 App Store 或 Google Play 的訂閱設定取消。</li></ul></section>
+<section><h3>聯絡我們</h3><p>使用上的問題、訂閱與帳號的問題，或對隱私權政策和你的資料有問題，請寫信到 <a href="mailto:haoworld1993@gmail.com">haoworld1993@gmail.com</a>。</p></section>
 </main>
 </body>
 </html>
